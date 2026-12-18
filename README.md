@@ -11,4 +11,6 @@ A simple Python command-line tool for looking up common network ports and their 
 Run the script with Python 3:
 
 ```bash
-py port_lookupv2.py
+py port_lookup.py
+---
+Enter a port number when prompted, or 0 to exit.

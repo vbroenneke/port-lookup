@@ -12,5 +12,6 @@ Run the script with Python 3:
 
 ```bash
 py port_lookup.py
----
+'''
+
 Enter a port number when prompted, or 0 to exit.
